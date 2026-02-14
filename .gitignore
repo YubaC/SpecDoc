@@ -22,6 +22,12 @@ lib-cov
 coverage
 *.lcov
 
+# Test reports
+reports/
+
+# Cucumber files
+@rerun.txt
+
 # nyc test coverage
 .nyc_output
 
@@ -137,3 +143,7 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# macOS files
+.DS_Store
+__MACOSX

@@ -1,0 +1,15 @@
+{
+    "default": {
+        "loaders": ["tsx/esm"],
+        "import": ["features/**/*.ts"],
+        "format": [
+            "progress-bar",
+            ["rerun", "@rerun.txt"],
+            ["usage", "reports/usage.features.txt"],
+            ["message", "reports/messages.features.ndjson"],
+            ["junit", "reports/junit.features.xml"]
+        ],
+        "retry": 2,
+        "retryTagFilter": "@flaky"
+    }
+}
